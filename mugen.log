@@ -1,0 +1,168 @@
+------------------------------------------
+M.U.G.E.N ver 1.00 (2011.01.18) status log
+------------------------------------------
+Parsing command line...
+Command line: C:\Users\Francisco\Desktop\DBZ The Crossover Legacy 2.0\DBZ The Crossover Legacy 2.0.exe
+Parse command line OK
+Initializing...
+Allocating game variables
+Reading configuration file...OK
+Initializing timer...performance timer enabled...frequency 1071806...OK
+Initializing keyboard...configuring...OK
+Initializing input engine...OK
+Initializing sound...Using SDL audio driver: dsound
+Requesting mixer parameters (44100, 16, 2, 2048)...
+Opened mixer with parameters (44100, 16, 2, 2048)...
+OK
+Initializing BGM...BGMThreadInit returned 0
+OK
+Initializing graphics...gameCoord 640x480...render mode 2_0...trying 640x480x16 mode 0x0...success...OK
+Setting callbacks...OK
+Initializing font...OK
+Initializing game variables...OK
+Loading system fonts...OK
+Loading options...
+Initializing pads...failed
+Reinitializing input engine...OK
+Remapping keys...OK
+Reinitializing input engine...OK
+Options loaded OK
+Loading system...
+  Load system file system.def...OK
+  Load system spr...OK
+  Load system snd...OK
+  Load system fonts...OK
+  Load system anim...OK
+  Load [Title Info]...OK
+  Load [Option Info]...OK
+  Load [Select Info]...OK
+  Load [VS Screen]...OK
+  Load [Victory Screen]...OK
+  Load [Demo Mode]...OK
+  Load [Continue Screen]...OK
+  Load [Game Over Screen]...OK
+  Load [Win Screen]...OK
+  Load [Survival Results Screen]...OK
+  Load [Default Ending]...OK
+  Load [End Credits]...OK
+  Load TitleBG...VersusBG...VictoryBG...SelectBG...OptionBG...OK
+  Loading fight data
+    Opening fight data file data/HyperDBZ_Lifebar/fight.def...OK
+    Reading [Files]...OK
+    Loading fonts...OK
+    Load fight anim...OK
+    Reading [Lifebar]...[Turns Lifebar]...[Simul Lifebar]...[Powerbar]...
+    [Face]...[Simul Face]...[Turns Face]...
+    [Name]...[Simul Name]...[Turns Name]...
+    [Time]...[Combo]...[Round]...[WinIcon]...OK
+    Allocating explods...OK
+  Fight data loaded OK
+System loaded OK
+Initialize OK
+Set up graphics...timer...OK
+Playing storyboard intro.def: scene
+attempting load and start...attempting load of data/intro.mp3...Couldn't open BGM file data/intro.mp3!
+error 1!
+Storyboard playback finished OK
+Finished playing storyboard intro.def: scene
+Initializing character info...OK
+Initializing select screen...finding characters...
+  Error reading character file: chars/empty/empty.def
+
+  Error reading character file: chars/empty/empty.def
+
+  Error reading character file: chars/empty/empty.def
+OK
+
+Entering main loop
+Playing storyboard intro.def: scene
+attempting load and start...attempting load of data/intro.mp3...Couldn't open BGM file data/intro.mp3!
+error 1!
+Storyboard playback canceled 400:0 kD p0
+Finished playing storyboard intro.def: scene
+Entering character select.
+attempting load and start...attempting load of sound/intro.mp3...hooking mixer callback...
+success!
+starting BGM...
+Initializing stage...
+  Loading BG...OK
+  Allocating helpers...OK
+Stage initialized OK
+Loading character chars/VegetaZ2\Normal_VegetaZ2.def...
+  Loading info...OK
+  Loading cmd command set files\vegeta.mfg...OK
+  Loading cns states\v_constants.cns...OK
+  Loading cns states\helpers.cns...OK
+  Loading cns states\state-2-3.cns...OK
+  Loading cns states\override.cns...OK
+  Loading cns v_config.txt...OK
+  Loading cns states\normals.cns...OK
+  Loading cns states\specials.cns...OK
+  Loading cns states\supers.cns...OK
+  Loading cmd state entry files\vegeta.mfg...OK
+  Loading common states common1.cns...OK
+  Unloading command names...OK
+  Loading sff files\armor_vegeta.sff...OK
+  Loading anim files\vegeta.air...OK
+  Loading snd files\vegeta.snd...OK
+  Loading pals...OK
+  84218 expressions (26092 on trigger lines)
+Character Normal_VegetaZ2.def loaded OK
+Loading character chars/GohanZ2/GohanZ2.def...
+  Loading info...OK
+  Loading cmd command set files\gohan.mfg...OK
+  Loading cns states\constants.cns...OK
+  Loading cns states\helpers.cns...OK
+  Loading cns states\state-2-3.cns...OK
+  Loading cns states\override.cns...OK
+  Loading cns config.txt...OK
+  Loading cns states\normals.cns...OK
+  Loading cns states\specials.cns...OK
+  Loading cns states\supers.cns...OK
+  Loading cmd state entry files\gohan.mfg...OK
+  Loading common states common1.cns...OK
+  Unloading command names...OK
+  Loading sff files\gohan.sff...OK
+  Loading anim files\gohan.air...OK
+  Loading snd files\gohan.snd...OK
+  Loading pals...OK
+  32752 expressions (11375 on trigger lines)
+Character GohanZ2.def loaded OK
+Start of game loop
+End of game loop
+Total time: 0.09s
+Total frames: 1 	Skipped frames: 0
+Avg game rate: 11.11
+Avg frame rate: 11.11
+
+Entering character select.
+attempting load and start...attempting load of sound/intro.mp3...success!
+starting BGM...
+Returned from main loop
+Deinitializing...
+Frames      : 1
+Time elapsed: 53.160 sec
+ticks: 5316, tps: 100, start 106, end 5422
+
+Clearing player cache...OK
+Freeing character info...OK
+Freeing select screen...OK
+Freeing fight data...OK
+Freeing system data...OK
+Freeing game variables...OK
+Deinitializing input...pad...keyboard...OK
+Removing callbacks...OK
+Deintializing timer...OK
+Deinitializing graphics...OK
+Deinitializing BGM...Cleaning up mixer callback...unhooking mixer callback...
+
+Mixer callback was entered 506 times
+Mixer callback timing stats (last 506 calls):
+	3.000000 median, 3.446640 avg, 4.868163 sample std. dev.
+Top 10 slowest times:	109 (1), 10 (1), 9 (1), 7 (3), 6 (16), 5 (82), 4 (107), 3 (82), 2 (202), 1 (11)
+Top 10 fastest times:	1 (11), 2 (202), 3 (82), 4 (107), 5 (82), 6 (16), 7 (3), 9 (1), 10 (1), 109 (1)
+OK
+Deinitializing sound...OK
+Successful program termination.
+
+Log file successfully closed.
